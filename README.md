@@ -1,7 +1,7 @@
+[![Status](https://img.shields.io/badge/status-legacy-orange)](https://img.shields.io/badge/status-legacy-orange) [![Maintenance](https://img.shields.io/badge/maintenance-inactive-red)](https://img.shields.io/badge/maintenance-inactive-red)
+
 # epidemics
 Simulação de Monte Carlo para propagação de doenças endêmicas (modelo SIS), no equilíbrio.
-
-[![Status](https://img.shields.io/badge/status-legacy-orange)](https://img.shields.io/badge/status-legacy-orange) [![Maintenance](https://img.shields.io/badge/maintenance-inactive-red)](https://img.shields.io/badge/maintenance-inactive-red)
 
 ## Status do projeto
 
